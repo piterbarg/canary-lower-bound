@@ -98,6 +98,50 @@ holds the eleven JSON certificate banks (exact rationals as strings) and a
 [README](certificates/README.md) that maps each file to the theorem or lemma
 it backs and describes its records.
 
+## Numbering in the journal version
+
+A shorter version of the first paper, "Robust Lower Bounds and Minimal Measures for
+Canary Options", has its sections and statements in a different order. The numbers
+quoted in this repository are those of the SSRN version; the table gives the
+corresponding numbers of the journal version. The checks W and C and the figures
+marked as not in the journal version belong to the SSRN version and to the second
+paper only.
+
+| SSRN version | Journal version |
+|---|---|
+| Proposition 5.6 | Proposition 3.4 |
+| Figure 2 | Figure 1 |
+| Section 6 | Section 4 |
+| Proposition 6.2 | not in the journal version |
+| Figure 7 | Figure 2 |
+| Theorem 6.5 | Theorem 4.5 |
+| Theorem 8.2 | Remark 5.6 |
+| Theorem 9.2 | Theorem 6.3 |
+| Theorem 9.3 | Theorem 6.5 |
+| Theorem 9.4 | Theorem 6.6 |
+| Example 9.5 | Example 6.10 |
+| Figure 8 | Figure 3 |
+| Section 9.5 | Section 6.5 |
+| Figure 9 | Figure 4 |
+| Lemma 10.1 | Lemma 7.1 |
+| Theorem 10.5 | Theorem 7.5 |
+| Section 11 | Section 8 |
+| Proposition 11.1 | Proposition 8.1 |
+| Theorem 12.1 | not in the journal version |
+| Theorem 12.2 | not in the journal version |
+| Figure 10 | not in the journal version |
+| Figure 11 | not in the journal version |
+| Proposition 13.1 | Proposition 5.2 |
+| Theorem 13.2 | Theorem 5.3 |
+| Figure 12 | not in the journal version |
+| Section 15 | Section 9 |
+| Appendix C.2 | not in the journal version |
+| Figure 13 | not in the journal version |
+| Appendix E.1 | Section S3.1 |
+| Section 5.2 | Section 3.1 |
+| Section 5.3 | Section 3.2 |
+| Section 10.1 | Section 7.1 |
+
 ## Provenance
 
 The code was written by Anthropic's Claude models under the author's
